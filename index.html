@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VeloceMart Lagos — Gadgets, Fashion &amp; Nationwide Delivery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ZEVRIONIS Demo Top Bar -->
+  <div class="demo-banner">
+    <span>E-COMMERCE STORE DEMO · Built by <strong>ZEVRIONIS</strong></span>
+    <div class="demo-banner-actions">
+      <button type="button" id="openOwnerModalBtn" class="owner-access-btn">🔒 Merchant Dashboard</button>
+      <a href="https://wa.me/message/5ZYHBNJBEVUPJ1" target="_blank" rel="noopener">Build Yours ↗</a>
+    </div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="header">
+    <a href="#" class="brand">
+      <span class="brand-icon">🛍️</span>
+      <div>
+        <strong>VeloceMart</strong>
+        <small>Lagos Flagship Store</small>
+      </div>
+    </a>
+
+    <nav class="nav">
+      <a href="#catalog">Shop Catalog</a>
+      <a href="#shipping">Nationwide Shipping</a>
+      <a href="#location">Showroom &amp; Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button type="button" class="icon-pill" id="openWishlistBtn" title="Saved Items">
+        ♡ <span id="wishCount">0</span>
+      </button>
+      <button type="button" class="cart-trigger" id="openCartBtn" aria-label="Open cart">
+        <span>🛒 Cart</span>
+        <span class="cart-badge" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <span class="pill">SAME-DAY LAGOS DISPATCH · NATIONWIDE WAYBILL</span>
+      <h1>Curated Tech, Watches &amp; Everyday Essentials Delivered Fast.</h1>
+      <p>
+        Shop verified gadgets, minimalist timepieces, and lifestyle gear with live stock tracking,
+        promo codes (use <strong>WELCOME10</strong>), and instant WhatsApp or bank transfer checkout.
+      </p>
+      <div class="hero-actions">
+        <a href="#catalog" class="btn-primary">Shop Collection ↓</a>
+        <a href="#location" class="btn-secondary">Visit Lagos Showroom</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Catalog Section -->
+  <section id="catalog" class="section">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">IN-STOCK &amp; READY TO SHIP</span>
+        <h2>Featured Products</h2>
+      </div>
+
+      <div class="filter-controls">
+        <input type="search" id="productSearch" class="search-box" placeholder="Search watches, earbuds, bags..." />
+        <div class="category-tabs" id="categoryTabs">
+          <button class="tab-btn active" data-cat="All">All Products</button>
+          <button class="tab-btn" data-cat="Gadgets & Tech">Gadgets &amp; Tech</button>
+          <button class="tab-btn" data-cat="Fashion & Watches">Fashion &amp; Watches</button>
+          <button class="tab-btn" data-cat="Home & Lifestyle">Home &amp; Lifestyle</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+  </section>
+
+  <!-- Shipping & Trust Guarantees -->
+  <section id="shipping" class="section">
+    <div class="section-head centered">
+      <span class="eyebrow">FAST LOGISTICS &amp; BUYER PROTECTION</span>
+      <h2>Lagos Express &amp; Interstate Waybill</h2>
+      <p>Every order is quality-checked, sealed, and dispatched with real-time rider or cargo tracking.</p>
+    </div>
+
+    <div class="zones-grid">
+      <article class="zone-card">
+        <span class="zone-tag">SAME-DAY LAGOS</span>
+        <h3>Ikeja, Mainland, Lekki &amp; VI</h3>
+        <p>Order before 4:00 PM for same-day dispatch rider delivery right to your doorstep.</p>
+        <strong>₦2,500 – ₦3,500 Delivery</strong>
+      </article>
+
+      <article class="zone-card featured-zone">
+        <span class="zone-tag">NATIONWIDE DELIVERY</span>
+        <h3>Abuja, PH, Ibadan &amp; 36 States</h3>
+        <p>Tracked GIGL / DHL interstate express delivery within 24–72 hours nationwide.</p>
+        <strong>₦5,500 Nationwide Shipping</strong>
+      </article>
+
+      <article class="zone-card">
+        <span class="zone-tag">VERIFIED WARRANTY</span>
+        <h3>7-Day Exchange &amp; Warranty</h3>
+        <p>100% authentic products with instant support via WhatsApp or in-store pickup.</p>
+        <strong>Pay via Transfer or WhatsApp</strong>
+      </article>
+    </div>
+  </section>
+
+  <!-- Google Map & Showroom Contact -->
+  <section id="location" class="section">
+    <div class="location-grid">
+      <div class="contact-box">
+        <span class="eyebrow">FLAGSHIP PICKUP &amp; SUPPORT</span>
+        <h2>Showroom Address &amp; Contact</h2>
+        <p class="contact-intro">Walk-in shopping, order pickups, and wholesale enquiries.</p>
+
+        <div class="info-item">
+          <strong>📍 Flagship Store Address</strong>
+          <p>18 Allen Avenue, Ikeja, Lagos, Nigeria</p>
+        </div>
+
+        <div class="info-item">
+          <strong>📞 Sales &amp; WhatsApp Desk</strong>
+          <p><a href="https://wa.me/2348140987265" target="_blank" rel="noopener">+234 814 098 7265</a></p>
+        </div>
+
+        <div class="info-item">
+          <strong>✉️ Customer Support Email</strong>
+          <p><a href="mailto:zevrionis@gmail.com">zevrionis@gmail.com</a></p>
+        </div>
+
+        <div class="info-item">
+          <strong>🕒 Store Hours</strong>
+          <p>Monday – Saturday: 9:00 AM – 7:00 PM</p>
+        </div>
+      </div>
+
+      <div class="map-frame">
+        <iframe
+          title="VeloceMart Ikeja Showroom Map"
+          src="https://www.google.com/maps?q=Allen%20Avenue%20Ikeja%20Lagos&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 VeloceMart Lagos · Built by <strong>ZEVRIONIS</strong> (<a href="mailto:zevrionis@gmail.com">zevrionis@gmail.com</a>)</p>
+  </footer>
+
+  <!-- PRODUCT QUICK-VIEW MODAL -->
+  <div class="modal-backdrop" id="quickViewModal" hidden>
+    <div class="qv-modal">
+      <button type="button" class="close-btn qv-close" id="closeQuickViewBtn">×</button>
+      <div id="quickViewContent" class="qv-grid"></div>
+    </div>
+  </div>
+
+  <!-- WISHLIST DRAWER -->
+  <div class="drawer-backdrop" id="wishlistDrawer" hidden>
+    <aside class="cart-drawer">
+      <div class="drawer-head">
+        <h3>Saved Wishlist Items</h3>
+        <button type="button" class="close-btn" id="closeWishlistBtn">×</button>
+      </div>
+      <div class="cart-items" id="wishlistContainer"></div>
+    </aside>
+  </div>
+
+  <!-- SHOPPING CART & CHECKOUT DRAWER -->
+  <div class="drawer-backdrop" id="cartDrawer" hidden>
+    <aside class="cart-drawer">
+      <div class="drawer-head">
+        <h3>Shopping Cart</h3>
+        <button type="button" class="close-btn" id="closeCartBtn">×</button>
+      </div>
+
+      <div class="cart-items" id="cartItemsContainer"></div>
+
+      <!-- Promo Code Box -->
+      <div class="promo-row">
+        <input type="text" id="promoCodeInput" placeholder="Promo code (e.g. WELCOME10)" />
+        <button type="button" id="applyPromoBtn" class="btn-secondary">Apply</button>
+      </div>
+      <p id="promoFeedback" class="promo-feedback"></p>
+
+      <form class="checkout-box" id="checkoutForm">
+        <label>Customer Name
+          <input type="text" id="custName" placeholder="e.g., David Okafor" required />
+        </label>
+
+        <label>Phone / WhatsApp Number
+          <input type="tel" id="custPhone" placeholder="e.g., 0802 991 4410" required />
+        </label>
+
+        <label>Shipping Location
+          <select id="shippingZoneSelect">
+            <option value="0" data-label="Store Pickup — Ikeja Showroom (Free)">Store Pickup — Ikeja Showroom (Free)</option>
+            <option value="2500" data-label="Lagos Mainland Dispatch (₦2,500)" selected>Lagos Mainland — ₦2,500</option>
+            <option value="3500" data-label="Lekki / VI / Ikoyi / Ajah (₦3,500)">Lekki / VI / Ikoyi / Ajah — ₦3,500</option>
+            <option value="5500" data-label="Nationwide Interstate Express (₦5,500)">Nationwide Interstate Express — ₦5,500</option>
+          </select>
+        </label>
+
+        <label>Delivery Address
+          <input type="text" id="custAddress" placeholder="House number, street, city & state" required />
+        </label>
+
+        <label>Preferred Payment Method
+          <select id="paymentMethodSelect">
+            <option value="WhatsApp Order & Pay on/before Dispatch">WhatsApp Order &amp; Instant Transfer</option>
+            <option value="Direct Bank Transfer (VeloceMart GTBank)">Direct Bank Transfer</option>
+            <option value="Paystack Card / USSD Link">Paystack Payment Link</option>
+          </select>
+        </label>
+
+        <div class="totals">
+          <div><span>Subtotal</span><strong id="cartSubtotal">₦0</strong></div>
+          <div id="discountRow" hidden><span>Promo Discount</span><strong id="cartDiscount" style="color:#16a34a">-₦0</strong></div>
+          <div><span>Shipping</span><strong id="cartShippingFee">₦2,500</strong></div>
+          <div class="grand-total"><span>Total Payable</span><strong id="cartGrandTotal">₦0</strong></div>
+        </div>
+
+        <button type="submit" class="btn-whatsapp full">Complete Order on WhatsApp →</button>
+      </form>
+    </aside>
+  </div>
+
+  <!-- AUTO-LOCKING MERCHANT OWNER PORTAL MODAL -->
+  <div class="modal-backdrop" id="ownerModal" hidden>
+    <div class="owner-modal">
+      <div class="drawer-head">
+        <h3>🔒 VeloceMart Merchant Portal</h3>
+        <button type="button" class="close-btn" id="closeOwnerBtn">×</button>
+      </div>
+
+      <!-- Step 1: PIN Gate -->
+      <div id="ownerLoginGate" class="pin-gate">
+        <p>Restricted store owner dashboard. Enter your PIN to access revenue analytics, customer orders, and product inventory.</p>
+        <p class="pin-hint">Demo PINs: <strong>1234</strong> or <strong>1233</strong></p>
+        <form id="ownerPinForm" class="pin-form">
+          <input type="password" id="ownerPinInput" maxlength="6" placeholder="Enter PIN" required />
+          <button type="submit" class="btn-primary">Unlock Store</button>
+        </form>
+        <p id="pinError" class="error-text"></p>
+      </div>
+
+      <!-- Step 2: Unlocked Merchant Workspace -->
+      <div id="ownerWorkspace" hidden>
+        <div class="owner-tabs">
+          <button type="button" class="owner-tab active" data-otab="analytics">📊 Sales Analytics</button>
+          <button type="button" class="owner-tab" data-otab="orders">📦 Customer Orders</button>
+          <button type="button" class="owner-tab" data-otab="catalogManage">🏷️ Products &amp; Photos</button>
+          <div class="owner-utility-btns">
+            <button type="button" id="resetStoreBtn" class="reset-btn">Reset Demo</button>
+            <button type="button" id="lockOwnerBtn" class="lock-btn">Lock</button>
+          </div>
+        </div>
+
+        <!-- Tab 1: Sales Analytics (Owner Only) -->
+        <div class="owner-panel" id="panel-analytics">
+          <div class="analytics-kpis">
+            <div class="a-kpi">
+              <span>TOTAL STORE REVENUE</span>
+              <strong id="statRevenue">₦0</strong>
+            </div>
+            <div class="a-kpi">
+              <span>ORDERS PLACED</span>
+              <strong id="statOrders">0</strong>
+            </div>
+            <div class="a-kpi">
+              <span>AVG. ORDER VALUE</span>
+              <strong id="statAvg">₦0</strong>
+            </div>
+            <div class="a-kpi">
+              <span>LOW STOCK ITEMS</span>
+              <strong id="statLowStock">0</strong>
+            </div>
+          </div>
+
+          <div class="chart-box">
+            <h4>Revenue Breakdown by Product Category</h4>
+            <div id="categoryBars" class="bars-wrap"></div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Customer Orders Queue -->
+        <div class="owner-panel" id="panel-orders" hidden>
+          <div id="ownerOrdersList" class="orders-list"></div>
+        </div>
+
+        <!-- Tab 3: Add / Edit Products & Photos -->
+        <div class="owner-panel" id="panel-catalogManage" hidden>
+          <form id="productForm" class="add-dish-form">
+            <h4 id="prodFormTitle">Add New Product</h4>
+            <input type="hidden" id="editProdId" />
+
+            <div class="form-grid-2">
+              <label>Product Name
+                <input type="text" id="prodName" placeholder="e.g., Ultra ANC Wireless Earbuds" required />
+              </label>
+              <label>Category
+                <select id="prodCategory">
+                  <option value="Gadgets & Tech">Gadgets &amp; Tech</option>
+                  <option value="Fashion & Watches">Fashion &amp; Watches</option>
+                  <option value="Home & Lifestyle">Home &amp; Lifestyle</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="form-grid-3">
+              <label>Price (₦)
+                <input type="number" id="prodPrice" min="1000" step="500" placeholder="38000" required />
+              </label>
+              <label>Stock Quantity
+                <input type="number" id="prodStock" min="0" placeholder="15" required />
+              </label>
+              <label>Variant / Color
+                <input type="text" id="prodVariant" placeholder="e.g., Matte Black" required />
+              </label>
+            </div>
+
+            <div class="form-grid-2">
+              <label>Short Description
+                <input type="text" id="prodDesc" placeholder="36-hour battery life, ENC mic, water-resistant case" required />
+              </label>
+              <label>Image URL (or upload below)
+                <input type="url" id="prodImageUrl" placeholder="https://..." />
+              </label>
+            </div>
+
+            <label>Upload Product Photo From Device (Auto-Compressed)
+              <input type="file" id="prodImageFile" accept="image/*" />
+            </label>
+
+            <div class="form-btns">
+              <button type="submit" class="btn-primary">Save Product</button>
+              <button type="button" class="btn-secondary" id="cancelEditBtn" hidden>Cancel Edit</button>
+            </div>
+          </form>
+
+          <div class="manage-list" id="ownerProductList"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
